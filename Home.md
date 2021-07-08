@@ -31,17 +31,17 @@ big. However, it is important to do a convergence test to ensure that
 the spectrum is accurately represented, because sometimes floating point
 truncation errors or finite window effects or errors due to higher order
 terms result in spectral artifacts at high frequencies. The finite
-window can be addressed to a certain extent by "boundary conditions" at
+window can be addressed to a certain extent by “boundary conditions” at
 the endpoints to finish the radiation integral to infinity. In general,
 be careful not to generate spurious radiation spectra!
 
 The cubic interpolation term can be estimated from a finite differenced
 third derivative of the function. For synchrotron motion the required
-resolution to resolve a frequency of $\omega/\omega_0$, where
-$\omega_0/\gamma$ is the rotation frequency, can be estimated from the
+resolution to resolve a frequency of *ω*/*ω*<sub>0</sub>, where
+*ω*<sub>0</sub>/*γ* is the rotation frequency, can be estimated from the
 Taylor expansion of the exponent as
-$\omega_0\Delta\tau\lesssim(\omega_0/\gamma\omega)^{1/3}$. For
+*ω*<sub>0</sub>*Δ**τ* ≲ (*ω*<sub>0</sub>/*γ**ω*)<sup>1/3</sup>. For
 wigglerlike motion the condition is similar, but scaled by the
 oscillation amplitude,
-$\omega_0\Delta\tau\lesssim(c/\omega\rho_0)^{1/3}$, where $\rho_0$ is
-the oscillation amplitude.
+*ω*<sub>0</sub>*Δ**τ* ≲ (*c*/*ω**ρ*<sub>0</sub>)<sup>1/3</sup>, where
+*ρ*<sub>0</sub> is the oscillation amplitude.
