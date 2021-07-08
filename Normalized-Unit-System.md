@@ -24,7 +24,7 @@ therefore proportional to momentum and not the normal velocity
 |         Time         |   *t*   |        *ω*<sub>0</sub>*t*         |
 |        Length        |   *x*   |      *ω*<sub>0</sub>*x*/*c*       |
 |       Momentum       |   *p*   |     *p*/*m*<sub>*e*</sub>*c*      |
-|      Potential       |   *A*   |     *e**A*/*m*<sub>*c*</sub>      |
+|      Potential       |   *A*   |     *e* *A*/*m*sub>*e*</sub>*c*   |
 | Charge to Mass Ratio | *q*/*m* | (*q*/*m*)/(*e*/*m*<sub>*e*</sub>) |
 
 Normalizations in RDTX
