@@ -1,6 +1,6 @@
 ---
 author:
-- A. G. R. Thomas[^1]
+- A. G. R. Thomas
 title: RDTX Users Manual
 ---
 
