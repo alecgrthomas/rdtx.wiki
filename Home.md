@@ -1,10 +1,7 @@
----
-author:
-- A. G. R. Thomas
-title: RDTX Users Manual
----
+# RDTX Users Manual
+*A. G. R. Thomas*
 
-# Overview
+## Overview
 
 The RDTX (Radiation Damped Electron Tracking '10) code is designed to
 calculate radiation spectra from arbitrary electron orbits in prescribed
