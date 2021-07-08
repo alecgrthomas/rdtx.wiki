@@ -11,9 +11,9 @@ and *m*<sub>*e*</sub> the electron mass, normalized quantities used in
 the code are shown in table
 <a href="#tabcon" data-reference-type="ref" data-reference="tabcon">1</a>.
 Note that *v* in the code generally stands for four-velocity
-*d**x*<sup>*μ*</sup>/*d**τ* and the three-vector components are
-therefore proportional to momentum and not the normal velocity
-*d**x*/*d**t*.
+*d* *x*<sup>*μ*</sup>/*d* *τ* and the three-vector components are
+therefore proportional to momentum and not the velocity
+*d* *x*/*d* *t*.
 
 <div class="center">
 
