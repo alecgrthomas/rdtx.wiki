@@ -40,8 +40,8 @@ third derivative of the function. For synchrotron motion the required
 resolution to resolve a frequency of *ω*/*ω*<sub>0</sub>, where
 *ω*<sub>0</sub>/*γ* is the rotation frequency, can be estimated from the
 Taylor expansion of the exponent as
-*ω*<sub>0</sub>*Δ**τ* ≲ (*ω*<sub>0</sub>/*γ**ω*)<sup>1/3</sup>. For
+*ω*<sub>0</sub>*Δ**τ* ≲ (*ω*<sub>0</sub>/*γω*)<sup>1/3</sup>. For
 wigglerlike motion the condition is similar, but scaled by the
 oscillation amplitude,
-*ω*<sub>0</sub>*Δ**τ* ≲ (*c*/*ω**ρ*<sub>0</sub>)<sup>1/3</sup>, where
+*ω*<sub>0</sub>*Δτ* ≲ (*c*/*ωρ*<sub>0</sub>)<sup>1/3</sup>, where
 *ρ*<sub>0</sub> is the oscillation amplitude.
