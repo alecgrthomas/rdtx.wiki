@@ -3,8 +3,8 @@
 -   Dump Parameters
 
     -   *Dump to New Folder*: Data are written to the folder
-        *output/run*. If this switch is **on** RDTX creates a new folder
-        *runXXX*, where *XXX* is a number 1 larger than any other folder
+        `output/run`. If this switch is `on` RDTX creates a new folder
+        `runXXX`, where `XXX` is a number 1 larger than any other folder
         – use this to not overwrite existing data.
 
     -   *Dump fields*: If **on**, the four-potentials on a grid are
@@ -17,9 +17,9 @@
 
     -   *N field dumps*: The total number of field output files, at
         regular intervals. The field data are output in the *x* − *z*
-        plane at *y* = *y*<sub>*s**l**i**c**e*</sub>.
+        plane at *y* = *y*<sub>*slice*</sub>.
 
-    -   *y slice*: The value of *y*<sub>*s**l**i**c**e*</sub>, which
+    -   *y slice*: The value of *y*<sub>*slice*</sub>, which
         defines the plane on which fields are output.
 
     -   *Nx*: Field output – number of grid cells in *x*.
@@ -27,7 +27,7 @@
     -   *Nz*: Field output – number of grid cells in *z*.
 
     -   *xsize*: Field output – the *x* axis spans
-         − *x*<sub>*s**i**z**e*</sub>/2 ≤ *x* ≤ *x*<sub>*s**i**z**e*</sub>/2.
+         − *x*<sub>*size*</sub>/2 ≤ *x* ≤ *x*<sub>*size*</sub>/2.
 
     -   *zsize*: Field output – the *z* axis spans
          − *z*<sub>*s**i**z**e*</sub>/2 ≤ *z* ≤ *z*<sub>*s**i**z**e*</sub>/2.
