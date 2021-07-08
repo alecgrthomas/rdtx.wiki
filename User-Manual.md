@@ -11,7 +11,7 @@
         outputted from code for visualization.
 
     -   *Moving frame*: If **on**, data are output in the frame with
-        transformed coordinate *z* → *z* − *c**t*.
+        transformed coordinate *z* → *z* − *c* *t*.
 
 -   Field Dump Parameters
 
@@ -30,7 +30,7 @@
          − *x*<sub>*size*</sub>/2 ≤ *x* ≤ *x*<sub>*size*</sub>/2.
 
     -   *zsize*: Field output – the *z* axis spans
-         − *z*<sub>*s**i**z**e*</sub>/2 ≤ *z* ≤ *z*<sub>*s**i**z**e*</sub>/2.
+         − *z*<sub>*size*</sub>/2 ≤ *z* ≤ *z*<sub>*size*</sub>/2.
 
 -   Time Parameters
 
