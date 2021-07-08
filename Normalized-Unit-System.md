@@ -1,29 +1,36 @@
+# Normalized Unit System
+
 The code is written in a set of normalized quantities defined in terms
-of only a few free parameters -- the charge to mass ratio of the
-particle $q/m$ ("q_over_m"), normalizing frequency $\omega_0$
-("omega_0"), the ratio of laser frequency to normalizing frequency
-("rww0") and the ratio of the normalizing frequency to the plasma
-frequency ("rw0wp"). Frequency here means angular frequency (i.e.
-frequency divided by $2\pi$). Using constants such as the speed of light
-$c$, $e$ the electron charge and $m_e$ the electron mass, normalized
-quantities used in the code are shown in table
-[1](#tabcon){reference-type="ref" reference="tabcon"}. Note that $v$ in
-the code generally stands for four-velocity $dx^\mu/d\tau$ and the
-three-vector components are therefore proportional to momentum and not
-the normal velocity $dx/dt$.
+of only a few free parameters – the charge to mass ratio of the particle
+*q*/*m* (“q_over_m”), normalizing frequency *ω*<sub>0</sub> (“omega_0”),
+the ratio of laser frequency to normalizing frequency (“rww0”) and the
+ratio of the normalizing frequency to the plasma frequency (“rw0wp”).
+Frequency here means angular frequency (i.e. frequency divided by 2*π*).
+Using constants such as the speed of light *c*, *e* the electron charge
+and *m*<sub>*e*</sub> the electron mass, normalized quantities used in
+the code are shown in table
+<a href="#tabcon" data-reference-type="ref" data-reference="tabcon">1</a>.
+Note that *v* in the code generally stands for four-velocity
+*d**x*<sup>*μ*</sup>/*d**τ* and the three-vector components are
+therefore proportional to momentum and not the normal velocity
+*d**x*/*d**t*.
 
-::: center
-::: {#tabcon}
-         Quantity         Symbol    Normalization
-  ---------------------- -------- -----------------
-           Time            $t$       $\omega_0t$
-          Length           $x$     $\omega_0 x/c$
-         Momentum          $p$        $p/m_ec$
-        Potential          $A$        $eA/m_c$
-   Charge to Mass Ratio   $q/m$    $(q/m)/(e/m_e)$
+<div class="center">
 
-  : Normalizations in RDTX
-:::
-:::
+<div id="tabcon">
 
-[\[tabcon\]]{#tabcon label="tabcon"}
+|       Quantity       | Symbol  |           Normalization           |
+|:--------------------:|:-------:|:---------------------------------:|
+|         Time         |   *t*   |        *ω*<sub>0</sub>*t*         |
+|        Length        |   *x*   |      *ω*<sub>0</sub>*x*/*c*       |
+|       Momentum       |   *p*   |     *p*/*m*<sub>*e*</sub>*c*      |
+|      Potential       |   *A*   |     *e**A*/*m*<sub>*c*</sub>      |
+| Charge to Mass Ratio | *q*/*m* | (*q*/*m*)/(*e*/*m*<sub>*e*</sub>) |
+
+Normalizations in RDTX
+
+</div>
+
+</div>
+
+<span id="tabcon" label="tabcon">\[tabcon\]</span>
